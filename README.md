@@ -2,7 +2,8 @@
 
 Arabic words are long, and a phone keyboard does nothing to help: no completion,
 no next-word suggestion, nothing that knows what usually follows what. This is a
-word-level model that does, shipped as a page you can type into.
+word-level model that does, shipped as a page you can type into:
+**https://habiba-mohamed5.github.io/arabic-predictive-typing/**
 
 It is judged on the number that matters to a person typing, not on accuracy:
 **how many keystrokes it saves**.
