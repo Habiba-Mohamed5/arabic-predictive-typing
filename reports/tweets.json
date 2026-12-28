@@ -1,0 +1,80 @@
+{
+  "register": "tweets",
+  "corpus": "tweets, one sentence per tweet",
+  "train_sentences": 103375,
+  "test_sentences": 22152,
+  "vocabulary": 70611,
+  "tokens": 1337981,
+  "trigram_contexts": 20016,
+  "fit_seconds": 1.9,
+  "with_context": {
+    "positions": 307113,
+    "top1": 0.06114036201658673,
+    "top3": 0.10542699267045029,
+    "keystrokes_manual": 1312440,
+    "keystrokes_with_model": 1142970,
+    "keystrokes_saved": 0.1291259028984182,
+    "completed": 0.2948491271942249,
+    "mean_word_length": 4.273475886725733,
+    "mean_keystrokes": 3.7216594543376544,
+    "by_word_length": {
+      "1": {
+        "manual": 5952,
+        "with_model": 5952,
+        "saved": 0.0
+      },
+      "2": {
+        "manual": 85534,
+        "with_model": 53677,
+        "saved": 0.37244838309911843
+      },
+      "3": {
+        "manual": 168750,
+        "with_model": 130030,
+        "saved": 0.2294518518518519
+      },
+      "4": {
+        "manual": 309500,
+        "with_model": 259191,
+        "saved": 0.16254927302100164
+      },
+      "5": {
+        "manual": 286750,
+        "with_model": 259987,
+        "saved": 0.09333217088055801
+      },
+      "6": {
+        "manual": 216000,
+        "with_model": 204525,
+        "saved": 0.05312499999999998
+      },
+      "7": {
+        "manual": 137508,
+        "with_model": 130670,
+        "saved": 0.0497280158245339
+      },
+      "8": {
+        "manual": 61640,
+        "with_model": 59310,
+        "saved": 0.03780012978585334
+      },
+      "9": {
+        "manual": 22725,
+        "with_model": 21982,
+        "saved": 0.032695269526952675
+      },
+      "10": {
+        "manual": 18081,
+        "with_model": 17646,
+        "saved": 0.024058403849344656
+      }
+    }
+  },
+  "unigram_only": {
+    "top1": 0.016336006616457135,
+    "top3": 0.04250552728148922,
+    "keystrokes_saved": 0.06839093596659662,
+    "completed": 0.2154516415781813
+  },
+  "wrong_top1": 0.9388596379834133
+}

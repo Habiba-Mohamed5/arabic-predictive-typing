@@ -1,0 +1,43 @@
+:root {
+  --ink: #12100e;
+  --muted: #6b6357;
+  --paper: #faf7f2;
+  --line: #e2dbd0;
+  --accent: #0f766e;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Noto Sans Arabic", "Segoe UI", system-ui, sans-serif;
+  line-height: 1.6;
+}
+main { max-width: 46rem; margin: 0 auto; padding: 3rem 1.25rem 5rem; }
+h1 { font-size: 1.7rem; margin: 0 0 .35rem; font-weight: 700; }
+.sub { color: var(--muted); margin: 0 0 2rem; font-size: .95rem; }
+.register { display: flex; gap: .5rem; margin-bottom: 1rem; }
+.register button {
+  border: 1px solid var(--line); background: #fff; color: var(--ink);
+  padding: .45rem .9rem; border-radius: 999px; cursor: pointer; font: inherit; font-size: .9rem;
+}
+.register button.on { border-color: var(--accent); color: var(--accent); background: #ecf7f5; }
+.editor { border: 1px solid var(--line); border-radius: 14px; background: #fff; overflow: hidden; }
+textarea {
+  width: 100%; border: 0; padding: 1rem 1.1rem; font: inherit; font-size: 1.15rem;
+  resize: vertical; background: transparent; color: var(--ink); outline: none;
+}
+.chips { display: flex; gap: .5rem; padding: .6rem .8rem .9rem; flex-wrap: wrap; min-height: 3.2rem; }
+.chip {
+  border: 1px solid var(--line); background: var(--paper); color: var(--ink);
+  padding: .35rem .8rem; border-radius: 10px; cursor: pointer; font: inherit;
+}
+.chip:hover, .chip:focus { border-color: var(--accent); color: var(--accent); }
+.chip small { color: var(--muted); margin-inline-start: .4rem; font-size: .7rem; }
+.stats { display: flex; gap: 2.5rem; margin: 1.5rem 0 2.5rem; flex-wrap: wrap; }
+.stats span { display: block; font-size: 1.6rem; font-weight: 700; color: var(--accent); }
+.stats small { color: var(--muted); font-size: .8rem; }
+.note { border-top: 1px solid var(--line); padding-top: 1.5rem; }
+.note h2 { font-size: 1rem; margin: 0 0 .6rem; }
+.note p { margin: 0 0 .8rem; }
+.small { color: var(--muted); font-size: .85rem; }

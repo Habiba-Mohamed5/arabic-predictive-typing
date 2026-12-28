@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة مفاتيح تتوقع الكلمة التالية · Arabic predictive keyboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>لوحة مفاتيح تتوقع الكلمة التالية</h1>
+    <p class="sub">Arabic predictive keyboard · a word-level model, scored on keystrokes saved rather than accuracy</p>
+  </header>
+
+  <div class="register" role="group" aria-label="Register">
+    <button data-register="prose" class="on">فصحى · formal</button>
+    <button data-register="tweets">عامية · chat</button>
+  </div>
+
+  <div class="editor">
+    <textarea id="box" rows="4" placeholder="اكتب هنا…" spellcheck="false"></textarea>
+    <div class="chips" id="chips"></div>
+  </div>
+
+  <div class="stats" id="stats">
+    <div><span id="accepted">0</span><small>words completed</small></div>
+    <div><span id="saved">0</span><small>characters saved</small></div>
+    <div><span id="rate">0%</span><small>of the characters you would have typed</small></div>
+  </div>
+
+  <section class="note">
+    <h2>What the numbers on the repo mean</h2>
+    <p>
+      The model in this page is the full model pruned to fit a browser. Typed through
+      the same held-out sentences it saves <strong>17.1%</strong> of the keystrokes in
+      formal writing and <strong>10.3%</strong> in chat. The unpruned model in the repo
+      scores higher: <strong>20.8%</strong> and <strong>12.9%</strong>, which is what the
+      README reports. The counter above measures you: every time you accept a suggestion
+      it adds the characters you did not have to type.
+    </p>
+    <p class="small">
+      The top suggestion is wrong 88% of the time in formal writing and 93% in chat, which
+      is why this is a completion keyboard, not an autocorrect. Nothing here is sent
+      anywhere: the model is a 4 MB file loaded with this page.
+    </p>
+  </section>
+</main>
+<script src="model.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

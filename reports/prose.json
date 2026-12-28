@@ -1,0 +1,80 @@
+{
+  "register": "prose",
+  "corpus": "Tashkeela prose, one line per passage (~59 words)",
+  "train_sentences": 20000,
+  "test_sentences": 2000,
+  "vocabulary": 42923,
+  "tokens": 1129688,
+  "trigram_contexts": 33088,
+  "fit_seconds": 1.7,
+  "with_context": {
+    "positions": 117671,
+    "top1": 0.11732712393028019,
+    "top3": 0.18657103279482626,
+    "keystrokes_manual": 473939,
+    "keystrokes_with_model": 375409,
+    "keystrokes_saved": 0.2078959528546923,
+    "completed": 0.42148872704404655,
+    "mean_word_length": 4.027661870809291,
+    "mean_keystrokes": 3.1903272684008805,
+    "by_word_length": {
+      "1": {
+        "manual": 1839,
+        "with_model": 1839,
+        "saved": 0.0
+      },
+      "2": {
+        "manual": 39454,
+        "with_model": 22458,
+        "saved": 0.4307801490343185
+      },
+      "3": {
+        "manual": 86508,
+        "with_model": 56184,
+        "saved": 0.35053405465390486
+      },
+      "4": {
+        "manual": 104440,
+        "with_model": 79940,
+        "saved": 0.23458445040214482
+      },
+      "5": {
+        "manual": 94120,
+        "with_model": 83069,
+        "saved": 0.1174139396515087
+      },
+      "6": {
+        "manual": 76938,
+        "with_model": 67539,
+        "saved": 0.12216330031973799
+      },
+      "7": {
+        "manual": 46907,
+        "with_model": 41991,
+        "saved": 0.10480312106934997
+      },
+      "8": {
+        "manual": 16040,
+        "with_model": 15057,
+        "saved": 0.06128428927680796
+      },
+      "9": {
+        "manual": 5112,
+        "with_model": 4817,
+        "saved": 0.05770735524256654
+      },
+      "10": {
+        "manual": 2581,
+        "with_model": 2515,
+        "saved": 0.02557148392096087
+      }
+    }
+  },
+  "unigram_only": {
+    "top1": 0.02732193998521301,
+    "top3": 0.06080512615682709,
+    "keystrokes_saved": 0.10547981913284199,
+    "completed": 0.29150767818748885
+  },
+  "wrong_top1": 0.8826728760697198
+}
